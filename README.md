@@ -1,0 +1,2 @@
+# sochakyun
+Socha Kyun pages
